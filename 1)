@@ -1,0 +1,25 @@
+#a
+driver_name=input("Enter driver name:")
+driver_distant=float(input("Enter distant:"))
+driver_consuption=float(input("Enter fuel consumption (L/100km):"))
+driver_price=float(input("Enter fuel price (KZT/L):"))
+#b
+litres_needer=driver_distant*driver_consuption
+fuel_cost=litres_needer*driver_price
+cost_per_km=fuel_cost//driver_distant
+#c
+print("="*30)
+print ("ROAD TRIP SUMMARY")
+print("="*30)
+print(f"Driver: {driver_name}")
+print(f"Distance: {driver_distant}")
+print(f"Comsumption: {driver_consuption}")
+print(f"Fuel price: {driver_price}")
+print("-"*30)
+print(f"Litres needed: {litres_needer}")
+print(f"Fuel cost: {fuel_cost}")
+print(f"Cost per km : {cost_per_km}")
+print("="*30)
+#d
+print("Trip longer than 300 km:", driver_distant > 300)
+print("Fuel cost above 5000 KZT:", fuel_cost > 5000)
